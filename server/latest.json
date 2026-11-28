@@ -1,9 +1,9 @@
 {
-  "product": "server",
-  "version": "1.72.0",
-  "released": "2026-11-29",
-  "notes": "Added",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.72.0/RapTech-Server.exe",
-  "size": 15308800,
-  "sha256": "7ee074eb7d9322c9aa93bdbf707fc54e6b0dcf878c6d8562deb1009655464e7d"
+    "product":  "server",
+    "version":  "1.72.0",
+    "released":  "2026-11-29",
+    "notes":  "Added RapSpot Wi-Fi QR integration in Counter Settings. Connects to RapSpot v0.1.6+ so active floor PCs (Client 1.100.0+) can show a session-linked Free Wi-Fi QR code that expires automatically when the PC session stops.",
+    "url":  "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.72.0/RapTech-Server.exe",
+    "size":  15308800,
+    "sha256":  "7ee074eb7d9322c9aa93bdbf707fc54e6b0dcf878c6d8562deb1009655464e7d"
 }
