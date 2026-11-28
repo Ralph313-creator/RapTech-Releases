@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.71.0",
-  "released": "2026-11-28",
-  "notes": "Added a dedicated sortable Status column to the Accounts table so banned, no curfew, and free session badges sit cleanly in their own column instead of beside the account name. Goes with client 1.99.0.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.71.0/RapTech-Server.exe",
-  "size": 15172608,
-  "sha256": "a979f709182c3909fbfc6bcee374c704c43e807fd7a6ffe359106f7dd5e23b0f"
+  "version": "1.72.0",
+  "released": "2026-11-29",
+  "notes": "Added",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.72.0/RapTech-Server.exe",
+  "size": 15308800,
+  "sha256": "7ee074eb7d9322c9aa93bdbf707fc54e6b0dcf878c6d8562deb1009655464e7d"
 }
