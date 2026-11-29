@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.72.1",
+  "version": "1.73.0",
   "released": "2026-11-29",
-  "notes": "Fixed RapSpot Wi-Fi QR codes expiring within 15 seconds while a PC session was still active. Pairs with Client 1.100.0+ and RapSpot v0.1.6+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.72.1/RapTech-Server.exe",
-  "size": 15308800,
-  "sha256": "045079abd0ef2a86269bee829dc246341b7bd9ae6c55f2214d3a7316b5257810"
+  "notes": "Removed RapSpot speed rate limiting in Counter Settings and QR minting so RapSpot manages Wi-Fi bandwidth limits directly. Pairs with Client 1.101.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.73.0/RapTech-Server.exe",
+  "size": 15307776,
+  "sha256": "92a8595e1efd0b16c211efb97eeb354a8952b8ba61f7901b33e66ec4b09bb520"
 }
