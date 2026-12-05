@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.73.0",
-  "released": "2026-11-29",
-  "notes": "Removed RapSpot speed rate limiting in Counter Settings and QR minting so RapSpot manages Wi-Fi bandwidth limits directly. Pairs with Client 1.101.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.73.0/RapTech-Server.exe",
-  "size": 15307776,
-  "sha256": "92a8595e1efd0b16c211efb97eeb354a8952b8ba61f7901b33e66ec4b09bb520"
+  "version": "1.74.0",
+  "released": "2026-12-05",
+  "notes": "Replace RapSpot Wi-Fi QR code with a lightweight 4-digit PIN flow and remove QR code dependencies. Pairs with Client 1.105.0+ and RapSpot v0.1.24+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.74.0/RapTech-Server.exe",
+  "size": 15227904,
+  "sha256": "b802194401d7003bccfd7e1c74065f64b027f91f0ab898fda10e4d6984f2857c"
 }
