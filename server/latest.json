@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.74.0",
-  "released": "2026-12-05",
-  "notes": "Replace RapSpot Wi-Fi QR code with a lightweight 4-digit PIN flow and remove QR code dependencies. Pairs with Client 1.105.0+ and RapSpot v0.1.24+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.74.0/RapTech-Server.exe",
-  "size": 15227904,
-  "sha256": "b802194401d7003bccfd7e1c74065f64b027f91f0ab898fda10e4d6984f2857c"
+  "version": "1.75.0",
+  "released": "2026-12-06",
+  "notes": "Add Menu announcements settings under Settings -> Client to configure the side placement (Right or Left) and editable pre-configured announcement text pushed to all connected PCs. Pairs with Client 1.106.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.75.0/RapTech-Server.exe",
+  "size": 15230464,
+  "sha256": "5629c6d6c58649eef1f4c9fbb210c688481b9130a083ea09beb4b6cfec28281f"
 }
