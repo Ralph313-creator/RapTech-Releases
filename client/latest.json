@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.104.0",
-  "released": "2026-12-03",
-  "notes": "Use default Windows windowing for the unlocked RapTech Menu (removing desktop z-order pinning and topmost tricks), improve bringing newly launched apps and games to the front, and fix the About button overlapping Forgot the password in the Admin Password popover. Pairs with Counter Server 1.73.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.104.0/RapTech.exe",
-  "size": 18655232,
-  "sha256": "d816f4b0f2814da57eb1b834ccbabf951bb1d27adf93a0a3660ec34bb9d4520c",
+  "version": "1.105.0",
+  "released": "2026-12-05",
+  "notes": "Replace RapSpot Wi-Fi QR code with a lightweight 4-digit PIN overlay on the launcher home screen and remove QR code dependencies. Pairs with Counter Server 1.74.0+ and RapSpot v0.1.24+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.105.0/RapTech.exe",
+  "size": 18574848,
+  "sha256": "64efa345f623b3a27732cb5f40c051cec21e650c9757820dbcb23488343cd24b",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
