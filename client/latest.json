@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.105.0",
-  "released": "2026-12-05",
-  "notes": "Replace RapSpot Wi-Fi QR code with a lightweight 4-digit PIN overlay on the launcher home screen and remove QR code dependencies. Pairs with Counter Server 1.74.0+ and RapSpot v0.1.24+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.105.0/RapTech.exe",
-  "size": 18574848,
-  "sha256": "64efa345f623b3a27732cb5f40c051cec21e650c9757820dbcb23488343cd24b",
+  "version": "1.106.0",
+  "released": "2026-12-06",
+  "notes": "Move Time Rates out of the bottom status bar into a RapSpot-style floating side card and add a configurable side Announcements card (Left or Right) with editable pre-configured shop reminders. Pairs with Counter Server 1.75.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.106.0/RapTech.exe",
+  "size": 18584064,
+  "sha256": "ffeaeefe832d0e42d6831da79e29e0ee1d2b6fe84a1c0a74ca2ac5638b1723cd",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
