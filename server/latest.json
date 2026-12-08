@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.75.0",
-  "released": "2026-12-06",
-  "notes": "Add Menu announcements settings under Settings -> Client to configure the side placement (Right or Left) and editable pre-configured announcement text pushed to all connected PCs. Pairs with Client 1.106.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.75.0/RapTech-Server.exe",
+  "version": "1.76.0",
+  "released": "2026-12-08",
+  "notes": "Switch RapSpot Wi-Fi partner settings and voucher handling from 4-digit PINs to RA-XXXX-XX voucher codes. Pairs with Client 1.107.0+ and RapSpot v0.1.28+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.76.0/RapTech-Server.exe",
   "size": 15230464,
-  "sha256": "5629c6d6c58649eef1f4c9fbb210c688481b9130a083ea09beb4b6cfec28281f"
+  "sha256": "672b6f76a96e9117d65bf634e7f61e7b6e939f1bcdd886347fd14e854ee01d36"
 }
