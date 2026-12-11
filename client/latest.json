@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.107.0",
-  "released": "2026-12-08",
-  "notes": "Switch the RapSpot Your Wi-Fi home overlay and RapSpot tab from 4-digit PINs to RA-XXXX-XX voucher codes. Pairs with Counter Server 1.76.0+ and RapSpot v0.1.28+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.107.0/RapTech.exe",
+  "version": "1.107.1",
+  "released": "2026-12-11",
+  "notes": "Fix Screen, Pointer speed, Volume, and Brightness popovers being covered by the Time Rates and Announcements cards on the launcher home screen. Pairs with Counter Server 1.76.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.107.1/RapTech.exe",
   "size": 18584576,
-  "sha256": "f5426b3933c70935d443bbdb8a937e46b878e8781192de00391f2a3e7f92a416",
+  "sha256": "d6029cd91d297ebe633905959e0f429fdbf6c2552968a07eeec916b4df4eff5d",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
