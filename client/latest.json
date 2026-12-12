@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.110.0",
+  "version": "1.110.1",
   "released": "2026-12-12",
-  "notes": "Added custom Category order in Apps & Games (reorder categories with up/down arrows for the launcher sidebar and top filter bar, while keeping the All Games grid order as-is) and click-to-collapse for sidebar categories (clicking an open category again now collapses it). Pairs with Counter Server 1.76.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.110.0/RapTech.exe",
+  "notes": "Enlarged category names, game names, and icons in the left Library sidebar for better readability across all monitor sizes. Pairs with Counter Server 1.76.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.110.1/RapTech.exe",
   "size": 18569216,
-  "sha256": "6bcb251c0febe13ce10778f4ac9fcf48d31f5b2f78642cd9cfacd0bcec10d1ca",
+  "sha256": "cc35840e4c9f9aa4f50726ebc055f5ccd17fc9c97d12b08d5573658ce5230aa4",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
