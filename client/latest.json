@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.108.1",
+  "version": "1.108.2",
   "released": "2026-12-12",
-  "notes": "Refine the unified Game Client layout: place Time Rates, full Your Wi-Fi details, and Announcements in a full-height left column; move Search, hover-to-open collapsed categories, and the consolidated Account & Timer panel (including Send time and Password) to the right column; widen the hero banner card; and remove redundant Sign in / Save time buttons from the top bar. Pairs with Counter Server 1.76.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.108.1/RapTech.exe",
+  "notes": "Fix the Game Client hero banner changing height when hovering games with different artwork sizes by locking a shorter fixed banner height and fixed artwork card frame (object-fit: cover), giving more vertical space to the game grid. Pairs with Counter Server 1.76.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.108.2/RapTech.exe",
   "size": 18551808,
-  "sha256": "a90fc625cb8a68ca329f2479664e7806684c4c9efd521eef6989c5b963d05b16",
+  "sha256": "7fc946265d0f0fa2ee2576ecd6468f094672005d43caf15bd78a2cb039f5ec8d",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
