@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.110.1",
+  "version": "1.110.2",
   "released": "2026-12-12",
-  "notes": "Enlarged category names, game names, and icons in the left Library sidebar for better readability across all monitor sizes. Pairs with Counter Server 1.76.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.110.1/RapTech.exe",
-  "size": 18569216,
-  "sha256": "cc35840e4c9f9aa4f50726ebc055f5ccd17fc9c97d12b08d5573658ce5230aa4",
+  "notes": "Removed unused legacy launcher themes, layouts, bundled fonts, and dead styles for a lighter, cleaner RapTech Menu. Pairs with Counter Server 1.76.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.110.2/RapTech.exe",
+  "size": 18548224,
+  "sha256": "bc538860d1014013d43254a770ff0e27b210e594394c56bd9d7974f63d404c4c",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
