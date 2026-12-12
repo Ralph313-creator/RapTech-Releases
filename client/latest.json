@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.108.2",
+  "version": "1.108.3",
   "released": "2026-12-12",
-  "notes": "Fix the Game Client hero banner changing height when hovering games with different artwork sizes by locking a shorter fixed banner height and fixed artwork card frame (object-fit: cover), giving more vertical space to the game grid. Pairs with Counter Server 1.76.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.108.2/RapTech.exe",
+  "notes": "Adjust the fixed Game Client hero banner to 192px tall with a portrait 144x166 artwork frame so vertical game posters fit cleanly without cropping or changing banner height. Pairs with Counter Server 1.76.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.108.3/RapTech.exe",
   "size": 18551808,
-  "sha256": "7fc946265d0f0fa2ee2576ecd6468f094672005d43caf15bd78a2cb039f5ec8d",
+  "sha256": "73333dd15f61a2b23dfcc8502cbec86c48bfcb36e63a131266de6379cc0352d9",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
