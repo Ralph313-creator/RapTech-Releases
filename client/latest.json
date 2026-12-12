@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.108.4",
+  "version": "1.109.0",
   "released": "2026-12-12",
-  "notes": "Fix the Hero PLAY button loading spinner overlapping the button by sizing it as a crisp 16px inline ring. Pairs with Counter Server 1.76.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.108.4/RapTech.exe",
-  "size": 18551808,
-  "sha256": "0d69549ab7a97f85b2bfc86813465d4d4818c07714fa119b53cf5371f4505eb8",
+  "notes": "Split the RapTech menu into a wallpaper-first Home page (Announcements top-right, Account Panel bottom-right, Time Rates & Your Wi-Fi collapsed top-left, large center Open Library button) and a dedicated Library tab (Collections, hover-to-open Categories, Hero Banner, and live top-bar search & timer pill) responsive across 720p to 1440p monitors. Pairs with Counter Server 1.76.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.109.0/RapTech.exe",
+  "size": 18561024,
+  "sha256": "133f65b0305feb26386a9525b16c0f8eb728718efced5a3d4c61249fab6ea990",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
