@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.76.0",
-  "released": "2026-12-08",
-  "notes": "Switch RapSpot Wi-Fi partner settings and voucher handling from 4-digit PINs to RA-XXXX-XX voucher codes. Pairs with Client 1.107.0+ and RapSpot v0.1.28+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.76.0/RapTech-Server.exe",
+  "version": "1.77.0",
+  "released": "2026-12-15",
+  "notes": "Replaced the Time sold tile on Books (Time sales) with Sale today. Pairs with Client 1.111.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.77.0/RapTech-Server.exe",
   "size": 15230464,
-  "sha256": "672b6f76a96e9117d65bf634e7f61e7b6e939f1bcdd886347fd14e854ee01d36"
+  "sha256": "af37150094efeb24a259e3738587fb62a917d5c190f3bb4c809a5dc7becf3b0f"
 }
