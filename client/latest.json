@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.111.0",
+  "version": "1.112.0",
   "released": "2026-12-15",
-  "notes": "Unified timer and account panel into one full-height collapsible right-edge overlay over all apps, folding to a slim bar with no timer text. Pairs with Counter Server 1.77.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.111.0/RapTech.exe",
-  "size": 18601984,
-  "sha256": "bc8bbbc6aa96a7c87442715593bca7345e712e814349acf7071cf2f45e1c1f76",
+  "notes": "Right overlay panel now opens Send Time, Password, Sign In, Chat, Saves, and Insert Coin directly inline on the panel, moves the collapsed/open handle to a simple top-right arrow (no progress bar), and fixes Open Menu foreground raise. Pairs with Counter Server 1.77.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.112.0/RapTech.exe",
+  "size": 18673152,
+  "sha256": "7faebcce0853111f5f7a4fa829a8ee8c432a61cad41e660235dae6a040c70f1f",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
