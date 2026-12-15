@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "released": "2026-12-15",
-  "notes": "Fresh 1.0.0 client release baseline (original Home Account card, Library/Store topbar mini-timer, and compact corner timer overlay). Pairs with Counter Server 1.77.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.0.0/RapTech.exe",
-  "size": 18548224,
-  "sha256": "bc0c3fce7c7f964a4bf126790bbc1dba8154863e16001e7ad96f5dcfb3811808",
+  "notes": "Streamlined full-width Library with top category tabs and Sort dropdown; removed Library banner, sidebar, Saves tab, and topbar timer; popup timer always on by default and redesigned bigger with Shop/PC header, customer status, pesos badge, bought summary, rate hint, and Log out button for signed-in sessions.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.1.0/RapTech.exe",
+  "size": 18544128,
+  "sha256": "47b05e83fd7b5e912797289dc8204d008021282052c3e9984df503c43a0de27b",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
