@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.77.0",
+  "version": "1.78.0",
   "released": "2026-12-15",
-  "notes": "Replaced the Time sold tile on Books (Time sales) with Sale today. Pairs with Client 1.111.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.77.0/RapTech-Server.exe",
+  "notes": "Removed Start each sitting with the countdown showing toggle from Client Settings (popup timer now always starts on by default).",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.78.0/RapTech-Server.exe",
   "size": 15230464,
-  "sha256": "af37150094efeb24a259e3738587fb62a917d5c190f3bb4c809a5dc7becf3b0f"
+  "sha256": "1782095984e4c96ebff335efd1d96c4647f1ada127fcd92495e05b76c093a115"
 }
