@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.110.2",
-  "released": "2026-12-12",
-  "notes": "Removed unused legacy launcher themes, layouts, bundled fonts, and dead styles for a lighter, cleaner RapTech Menu. Pairs with Counter Server 1.76.0+.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.110.2/RapTech.exe",
-  "size": 18548224,
-  "sha256": "bc538860d1014013d43254a770ff0e27b210e594394c56bd9d7974f63d404c4c",
+  "version": "1.111.0",
+  "released": "2026-12-15",
+  "notes": "Unified timer and account panel into one full-height collapsible right-edge overlay over all apps, folding to a slim bar with no timer text. Pairs with Counter Server 1.77.0+.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.111.0/RapTech.exe",
+  "size": 18601984,
+  "sha256": "bc8bbbc6aa96a7c87442715593bca7345e712e814349acf7071cf2f45e1c1f76",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
