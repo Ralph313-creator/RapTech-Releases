@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "released": "2026-12-15",
-  "notes": "Streamlined full-width Library with top category tabs and Sort dropdown; removed Library banner, sidebar, Saves tab, and topbar timer; popup timer always on by default and redesigned bigger with Shop/PC header, customer status, pesos badge, bought summary, rate hint, and Log out button for signed-in sessions.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.1.0/RapTech.exe",
-  "size": 18544128,
-  "sha256": "47b05e83fd7b5e912797289dc8204d008021282052c3e9984df503c43a0de27b",
+  "notes": "Larger Library and Store category tabs; fixed UTF-8 encoding in search placeholder and status labels; moved Store checkout to a header cart icon with dropdown and removed the bottom checkout footer.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.1.1/RapTech.exe",
+  "size": 18549760,
+  "sha256": "14ae3ec379f850f913da7a2c95a7956d972c0424bf3466c2c4d8d73665f26cd5",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
