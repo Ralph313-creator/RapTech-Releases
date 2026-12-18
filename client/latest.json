@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.1.1",
-  "released": "2026-12-15",
-  "notes": "Larger Library and Store category tabs; fixed UTF-8 encoding in search placeholder and status labels; moved Store checkout to a header cart icon with dropdown and removed the bottom checkout footer.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.1.1/RapTech.exe",
-  "size": 18549760,
-  "sha256": "14ae3ec379f850f913da7a2c95a7956d972c0424bf3466c2c4d8d73665f26cd5",
+  "version": "1.2.0",
+  "released": "2026-12-18",
+  "notes": "Enhanced Esports Glass HUD menu with segmented top navigation, live mini-timer pill in Library and Store, 1-click Quick Play dock on Home, and smoother menu performance across all themes. Goes with counter 1.78.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.2.0/RapTech.exe",
+  "size": 18560512,
+  "sha256": "9fa4d49a44691542acbdf33ff57c6d7a0cb569a02c2eed8acb6bd524b21e08e9",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
