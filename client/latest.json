@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.4.0",
-  "released": "2026-12-20",
-  "notes": "Replaced the lock screen wall clock with the live idle auto-shutdown countdown (with urgent final-30s warning and enlarged shop brand fallback when off) and added a Restart button beside Shut down with in-place confirmation. Goes with counter 1.78.0.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.4.0/RapTech.exe",
-  "size": 18583552,
-  "sha256": "2c8972fb65c2f12d85809a7a2c87aeed2c2dbea22116a3fbf6c081ee047fbcf6",
+  "version": "1.5.0",
+  "released": "2026-12-21",
+  "notes": "Dropped counter-enforced volume cap enforcement while keeping the launcher's local volume control. Goes with counter 1.79.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.0/RapTech.exe",
+  "size": 18577408,
+  "sha256": "cd69ab9da88c3ab9d9e44f842ef4c692354a8d74644c4dbdbddcf40feed826fc",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
