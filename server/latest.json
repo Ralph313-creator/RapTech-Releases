@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.78.0",
-  "released": "2026-12-15",
-  "notes": "Removed Start each sitting with the countdown showing toggle from Client Settings (popup timer now always starts on by default).",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.78.0/RapTech-Server.exe",
-  "size": 15230464,
-  "sha256": "1782095984e4c96ebff335efd1d96c4647f1ada127fcd92495e05b76c093a115"
+  "version": "1.79.0",
+  "released": "2026-12-21",
+  "notes": "Dropped per-computer Max volume control, added time queuing for offline PCs (starts running only when RapTech opens on the PC, with deduct support while off), and added rate-card, Add time, and Deduct time controls to the Account panel. Goes with client 1.5.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.79.0/RapTech-Server.exe",
+  "size": 15242752,
+  "sha256": "ac10f5fa8e3345cb02a7569d465e5921fb5a6ae3c129e4967bbac2a7ae4f4787"
 }
