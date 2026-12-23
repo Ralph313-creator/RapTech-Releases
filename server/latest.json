@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.79.0",
-  "released": "2026-12-21",
-  "notes": "Dropped per-computer Max volume control, added time queuing for offline PCs (starts running only when RapTech opens on the PC, with deduct support while off), and added rate-card, Add time, and Deduct time controls to the Account panel. Goes with client 1.5.0.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.79.0/RapTech-Server.exe",
-  "size": 15242752,
-  "sha256": "ac10f5fa8e3345cb02a7569d465e5921fb5a6ae3c129e4967bbac2a7ae4f4787"
+  "version": "1.80.0",
+  "released": "2026-12-23",
+  "notes": "Reorganized Settings into focused category views with a Show all toggle on both Counter and Client tabs, split Integrations (Telegram, RapSpot Wi-Fi, customer phone chat link) out from Floor computers, and grouped Client settings into 5 clean 2-column categories. Goes with client 1.5.2.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.80.0/RapTech-Server.exe",
+  "size": 15244800,
+  "sha256": "45f8e93a8c0e9e2a9e84cf89805d15b4a9f2d76b23e87ce5e41a7a3909ebfd67"
 }
