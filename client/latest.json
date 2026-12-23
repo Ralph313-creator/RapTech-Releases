@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.5.1",
-  "released": "2026-12-21",
-  "notes": "Fixed lock screen login error messages being pushed off-screen, removed the duplicate dot beside Counter connected, and polished Time Rates, popovers, free session display, Store theme colors, and narrow-screen top bar layout. Goes with counter 1.79.0.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.1/RapTech.exe",
-  "size": 18579456,
-  "sha256": "a2c6f5ef79b17b76a1635bed853dd6c8a49e060373b2a5e69f3994357275e423",
+  "version": "1.5.2",
+  "released": "2026-12-23",
+  "notes": "Fixed Operator Panel buttons and active tab turning red when opened on an idle PC, unified Store tab category pills and poster cards with Library, improved Home Quick Play dock spacing on 768p screens, and polished status bar and popover button styling. Goes with counter 1.79.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.2/RapTech.exe",
+  "size": 18584064,
+  "sha256": "cc7e4bd791915bd1732c7f70891db575b6f432b44e75ee9da86a6fdada28587e",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
