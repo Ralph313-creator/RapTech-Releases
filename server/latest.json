@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.80.0",
-  "released": "2026-12-23",
-  "notes": "Reorganized Settings into focused category views with a Show all toggle on both Counter and Client tabs, split Integrations (Telegram, RapSpot Wi-Fi, customer phone chat link) out from Floor computers, and grouped Client settings into 5 clean 2-column categories. Goes with client 1.5.2.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.80.0/RapTech-Server.exe",
-  "size": 15244800,
-  "sha256": "45f8e93a8c0e9e2a9e84cf89805d15b4a9f2d76b23e87ce5e41a7a3909ebfd67"
+  "version": "1.80.1",
+  "released": "2026-12-26",
+  "notes": "Fixed End free logging out signed-in customers who still have time — they now stay signed in and their remaining time continues counting down, and the dashboard updates immediately. Goes with client 1.5.3.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.80.1/RapTech-Server.exe",
+  "size": 15248896,
+  "sha256": "48061e43edbfc376e089748a58502902d7308a09554463a4e07587a7032b4c9b"
 }
