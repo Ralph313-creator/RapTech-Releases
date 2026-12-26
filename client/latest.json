@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.5.2",
-  "released": "2026-12-23",
-  "notes": "Fixed Operator Panel buttons and active tab turning red when opened on an idle PC, unified Store tab category pills and poster cards with Library, improved Home Quick Play dock spacing on 768p screens, and polished status bar and popover button styling. Goes with counter 1.79.0.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.2/RapTech.exe",
-  "size": 18584064,
-  "sha256": "cc7e4bd791915bd1732c7f70891db575b6f432b44e75ee9da86a6fdada28587e",
+  "version": "1.5.3",
+  "released": "2026-12-26",
+  "notes": "Fixed End free keeping signed-in customers on their remaining time without logging them out, clearing any leftover machine free-use flag and reporting the updated status immediately to the counter. Goes with counter 1.80.1.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.3/RapTech.exe",
+  "size": 18584576,
+  "sha256": "b32250745202cc16fe315a495419e9e227e922a5fd31c9c883fdad7ed84a069a",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
