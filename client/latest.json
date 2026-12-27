@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.5.3",
-  "released": "2026-12-26",
-  "notes": "Fixed End free keeping signed-in customers on their remaining time without logging them out, clearing any leftover machine free-use flag and reporting the updated status immediately to the counter. Goes with counter 1.80.1.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.3/RapTech.exe",
-  "size": 18584576,
-  "sha256": "b32250745202cc16fe315a495419e9e227e922a5fd31c9c883fdad7ed84a069a",
+  "version": "1.5.4",
+  "released": "2026-12-28",
+  "notes": "Cleaned up unused code and legacy styles in RapTech Menu for a leaner bundle, and updated gamepad focus handling for the glass popup scrims. Goes with counter 1.80.1.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.4/RapTech.exe",
+  "size": 18572288,
+  "sha256": "dcbc85d81da6d80e083ecb4066f844be3a5151ee98876949489bb8681f5e4d5b",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
