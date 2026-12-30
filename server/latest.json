@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.80.1",
-  "released": "2026-12-26",
-  "notes": "Fixed End free logging out signed-in customers who still have time — they now stay signed in and their remaining time continues counting down, and the dashboard updates immediately. Goes with client 1.5.3.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.80.1/RapTech-Server.exe",
-  "size": 15248896,
-  "sha256": "48061e43edbfc376e089748a58502902d7308a09554463a4e07587a7032b4c9b"
+  "version": "1.81.0",
+  "released": "2026-12-30",
+  "notes": "Added a custom peso amount box under Paid at the counter on both computer and account panels, automatically priced using the shop's rate card (available to staff with Sell time at the rate card). Goes with client 1.5.4.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.81.0/RapTech-Server.exe",
+  "size": 15251456,
+  "sha256": "8fdec5421f28b423bb0d371ff577128440105ed6c58a15fc8b90696fcab1e2a1"
 }
