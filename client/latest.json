@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.5.4",
-  "released": "2026-12-28",
-  "notes": "Cleaned up unused code and legacy styles in RapTech Menu for a leaner bundle, and updated gamepad focus handling for the glass popup scrims. Goes with counter 1.80.1.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.5.4/RapTech.exe",
-  "size": 18572288,
-  "sha256": "dcbc85d81da6d80e083ecb4066f844be3a5151ee98876949489bb8681f5e4d5b",
+  "version": "1.6.0",
+  "released": "2026-12-30",
+  "notes": "Added Lock for maintenance mode (from the counter or local Operator Panel): disables the coin slot and customer sign-in immediately, lets any active customer finish their remaining time with an on-screen notice, then cleanly signs out and locks into the Maintenance screen. Goes with counter 1.82.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.6.0/RapTech.exe",
+  "size": 18580480,
+  "sha256": "cb5b9abd3e3afb3894df9b8f5d794324e8303f41c6ca0fc141147728a2b6d9bd",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
