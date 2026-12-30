@@ -1,9 +1,9 @@
 {
   "product": "server",
-  "version": "1.81.0",
+  "version": "1.82.0",
   "released": "2026-12-30",
-  "notes": "Added a custom peso amount box under Paid at the counter on both computer and account panels, automatically priced using the shop's rate card (available to staff with Sell time at the rate card). Goes with client 1.5.4.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.81.0/RapTech-Server.exe",
-  "size": 15251456,
-  "sha256": "8fdec5421f28b423bb0d371ff577128440105ed6c58a15fc8b90696fcab1e2a1"
+  "notes": "Account Spent totals are now preserved when clearing or deleting Books records, with a new owner-only Reset spent button on the Accounts page. Added per-PC and all-PC Lock for maintenance controls (with graceful draining so active users finish their remaining time before locking). Goes with client 1.6.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/server-v1.82.0/RapTech-Server.exe",
+  "size": 15258112,
+  "sha256": "fa63d8662e819b2b45a8c24cdb13ce8f5a39dd1a1add6842737a60aa2830550a"
 }
