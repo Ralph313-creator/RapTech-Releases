@@ -1,11 +1,11 @@
 {
   "product": "client",
-  "version": "1.7.0",
-  "released": "2027-01-01",
-  "notes": "Lock screen now displays this computer's device name (e.g. PC-1) instead of a logo, with the shop name in the top badge. Reduced background CPU wakeups, kernel/service polling overhead, and menu backdrop GPU blur cost. Goes with counter 1.82.0.",
-  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.7.0/RapTech.exe",
+  "version": "1.7.1",
+  "released": "2027-01-02",
+  "notes": "Apply curfew exemption immediately on sign-in so staff floor logins unlock right away during curfew hours without waiting for a separate account broadcast. Goes with counter 1.83.0.",
+  "url": "https://github.com/Ralph313-creator/RapTech-Releases/releases/download/client-v1.7.1/RapTech.exe",
   "size": 18585088,
-  "sha256": "85494598d1d4e221b52875884af7c41097ed12dc440f024edf415421d6dcbf56",
+  "sha256": "2ffac2848ad2fceb05b7ae94128f3e80ecde286ec197cccc404a69869779a211",
   "pawnio": {
     "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
     "size": 3410960,
